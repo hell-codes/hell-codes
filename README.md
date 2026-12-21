@@ -1,4 +1,4 @@
-<img width="100%" src="./header-banner.svg" alt="Prabin Yadav, Student Developer, B.Tech CSE at Amrita Vishwa Vidyapeetham"/>
+<img width="100%" src="./header-banner.svg" alt="Prabin Yadav. Turning ideas into systems that actually work."/>
 
 <div align="center">
 
@@ -8,18 +8,19 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2800&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Prabin+(hell-codes);2nd+Year+CSE+%40+Amrita;I+build+real-world+web+apps;Play+bold%2C+ship+often" alt="Typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2800&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Prabin+(hell-codes);2nd+Year+CSE+%40+Amrita;I+build+real-world+web+apps;Turning+ideas+into+real+projects" alt="Typing introduction"/>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=hell-codes&color=cc0000&style=flat-square&label=PROFILE+VIEWS" alt="Profile views"/>
 <img src="https://img.shields.io/github/followers/hell-codes?style=flat-square&color=ffd700&labelColor=0d0000&logo=github&label=Followers" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/hell-codes?style=flat-square&color=b8860b&labelColor=0d0000&logo=github&label=Stars" alt="Stars"/>
 
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0000,50:ffd700,100:0d0000&height=3" alt=""/>
 
-## 🏏 Player Profile
+## 👨‍💻 About Me
 
 <table>
 <tr>
@@ -40,6 +41,11 @@ currently:
   - Learning new technologies daily
   - Turning ideas into real projects
 
+stats:
+  projects_built: 10+
+  technologies:   7+
+  certifications: 4
+
 quote: "I don't follow paths, I create systems."
 ```
 
@@ -54,7 +60,7 @@ quote: "I don't follow paths, I create systems."
 </tr>
 </table>
 
-## 🏏 The Kit Bag
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -62,7 +68,32 @@ quote: "I don't follow paths, I create systems."
 
 </div>
 
-## 🏏 Match Highlights
+## 💡 What I'm Working On
+
+<table width="100%">
+<tr>
+<td width="33%" align="center" valign="top">
+
+### 🌐 Web Dev
+Building modern, responsive web apps with **HTML, CSS, JavaScript and TypeScript**, backed by Firebase.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🐍 Python & Java
+Writing practical programs that solve real problems, using OOP, data structures and algorithms.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🗄️ Databases
+Learning **SQL and Firebase** to connect interfaces to real cloud data and backend systems.
+
+</td>
+</tr>
+</table>
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
@@ -89,9 +120,19 @@ Six physics visualizations drawn on HTML5 Canvas, built to make concepts visible
 </tr>
 </table>
 
+<div align="center">
+
+<a href="https://prabinyadav.dev"><img width="92%" src="./portfolio.png" alt="prabinyadav.dev portfolio preview"/></a>
+
+| Pages | Canvas | Backend | Dependencies |
+|:--:|:--:|:--:|:--:|
+| 6 public + admin panel | 7 scenes, one per page | Firestore + Auth | Zero, pure browser APIs |
+
+</div>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0000,50:cc0000,100:0d0000&height=3" alt=""/>
 
-## 🏏 Scoreboard
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -99,24 +140,24 @@ Six physics visualizations drawn on HTML5 Canvas, built to make concepts visible
 
 <br/><br/>
 
-<img src="https://fabianocouto-activity-graph.vercel.app/graph/?username=hell-codes&bg_color=0d0000&color=ffd700&line=cc0000&point=ffb700&area=true&area_color=8b0000&border_color=8b0000&title_color=ffd700&custom_title=Prabin%27s%20Run%20Rate" width="96%" alt="Contribution activity graph"/>
+<img src="https://fabianocouto-activity-graph.vercel.app/graph/?username=hell-codes&bg_color=0d0000&color=ffd700&line=cc0000&point=ffb700&area=true&area_color=8b0000&border_color=8b0000&title_color=ffd700&custom_title=Prabin%27s%20Contribution%20Graph" width="96%" alt="Contribution activity graph"/>
 
 </div>
 
-## 🏏 Trophy Cabinet
+## 🎓 Certifications
 
 <div align="center">
 
 | Certificate | Issuer | Status |
 |:--|:--:|:--:|
-| 🏆 Android App Development | Udemy | ✅ Completed |
-| 🏆 IBM Certification | IBM | ✅ Completed |
-| 🏆 Java Certification | Infosys | ✅ Completed |
-| 🏆 Python Certification | Cisco | ✅ Completed |
+| 📜 Android App Development | Udemy | ✅ Completed |
+| 📜 IBM Certification | IBM | ✅ Completed |
+| 📜 Java Certification | Infosys | ✅ Completed |
+| 📜 Python Certification | Cisco | ✅ Completed |
 
 </div>
 
-## 🏏 Join My Team
+## 🤝 Connect With Me
 
 <div align="center">
 
@@ -124,7 +165,7 @@ Six physics visualizations drawn on HTML5 Canvas, built to make concepts visible
 
 <br/>
 
-**Ee Sala Code Namde** ❤️💛
+**Code is not just logic. It is power, precision and perspective.**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd700,30:b8860b,60:8b0000,100:0d0000&height=150&section=footer" alt=""/>
 
