@@ -93,44 +93,32 @@ Learning **SQL and Firebase** to connect interfaces to real cloud data and backe
 </tr>
 </table>
 
-## 🚀 Featured Projects
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0000,50:cc0000,100:0d0000&height=3" alt=""/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 [Portfolio](https://prabinyadav.dev)
-My personal site with a custom cursor, canvas animations and Firestore-backed project data.
-
-**HTML · CSS · JavaScript · Firebase**
-
-[Live site](https://prabinyadav.dev) | [Source](https://github.com/hell-codes/prabinyadav.github.io)
-
-</td>
-<td width="50%" valign="top">
-
-### ⚛️ [QuantumViz](https://github.com/hell-codes/QuantumViz)
-Six physics visualizations drawn on HTML5 Canvas, built to make concepts visible.
-
-**HTML5 Canvas · JavaScript**
-
-[Source](https://github.com/hell-codes/QuantumViz)
-
-</td>
-</tr>
-</table>
+## 🚀 Featured Project
 
 <div align="center">
 
+### 🌐 [prabinyadav.dev](https://prabinyadav.dev)
+
+*My personal portfolio: a custom-built site with animated canvas scenes and a Firebase-powered admin panel.*
+
 <a href="https://prabinyadav.dev"><img width="92%" src="./portfolio.png" alt="prabinyadav.dev portfolio preview"/></a>
+
+<br/><br/>
 
 | Pages | Canvas | Backend | Dependencies |
 |:--:|:--:|:--:|:--:|
 | 6 public + admin panel | 7 scenes, one per page | Firestore + Auth | Zero, pure browser APIs |
 
+<br/>
+
+<a href="https://prabinyadav.dev"><img src="https://img.shields.io/badge/Live_Site-prabinyadav.dev-ffd700?style=for-the-badge&labelColor=0d0000" alt="Live site"/></a>
+<a href="https://github.com/hell-codes/prabinyadav.github.io"><img src="https://img.shields.io/badge/Source_Code-GitHub-cc0000?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0000" alt="Source code"/></a>
+
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0000,50:cc0000,100:0d0000&height=3" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0000,50:ffd700,100:0d0000&height=3" alt=""/>
 
 ## 📊 GitHub Activity
 
@@ -161,12 +149,13 @@ Six physics visualizations drawn on HTML5 Canvas, built to make concepts visible
 
 <div align="center">
 
-[Portfolio](https://prabinyadav.dev) · [Email](mailto:prabin.yadav.0.0.18@gmail.com) · [LinkedIn](https://linkedin.com/in/prabinyadav) · [GitHub](https://github.com/hell-codes) · [Instagram](https://instagram.com/crazy.prabin_18) · [WhatsApp](https://wa.me/917250854792)
+<a href="https://prabinyadav.dev"><img src="https://img.shields.io/badge/Portfolio-ffd700?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
+<a href="mailto:prabin.yadav.0.0.18@gmail.com"><img src="https://img.shields.io/badge/Email-cc0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://linkedin.com/in/prabinyadav"><img src="https://img.shields.io/badge/LinkedIn-b8860b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/hell-codes"><img src="https://img.shields.io/badge/GitHub-8b0000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://instagram.com/crazy.prabin_18"><img src="https://img.shields.io/badge/Instagram-ffb700?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram"/></a>
+<a href="https://wa.me/917250854792"><img src="https://img.shields.io/badge/WhatsApp-cc0000?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 
-<br/>
-
-**Code is not just logic. It is power, precision and perspective.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd700,30:b8860b,60:8b0000,100:0d0000&height=150&section=footer" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd700,30:b8860b,60:8b0000,100:0d0000&height=240&section=footer&text=Code%20is%20not%20just%20logic.%20It%20is%20power%2C%20precision%20and%20perspective.&fontSize=20&fontColor=ffffff&fontAlignY=50" alt="Code is not just logic. It is power, precision and perspective."/>
 
 </div>
